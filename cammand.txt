@@ -1,0 +1,13 @@
+How to run (3 commands)
+
+pip install -r requirements.txt       # one time
+python setup_check.py                 # verify everything is ready
+python self_healer.py                 # start the live demo
+Then in a second terminal to demo self-healing:
+
+
+python kill_service.py                # interactive menu to crash any service
+Then generate the HTML report:
+
+
+python dashboard.py                   # open reports/report.html in a browser

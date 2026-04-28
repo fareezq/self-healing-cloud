@@ -1,0 +1,29 @@
+{
+    "_comment": "Configuration file for the AI-Driven Self-Healing Cloud system.",
+    "_comment2": "Edit this file to add/remove services or change check intervals.",
+
+    "check_interval_seconds": 10,
+    "log_file": "logs/healing_log.txt",
+    "report_file": "reports/report.html",
+
+    "services": [
+        {
+            "name": "Traffic Monitor",
+            "script": "services/traffic_monitor.py",
+            "log_file": "logs/traffic_monitor.log",
+            "description": "Monitors real-time traffic flow across smart city intersections"
+        },
+        {
+            "name": "Water Supply Monitor",
+            "script": "services/water_supply_monitor.py",
+            "log_file": "logs/water_supply_monitor.log",
+            "description": "Tracks water pressure, flow rate, and distribution across city zones"
+        },
+        {
+            "name": "Power Grid Monitor",
+            "script": "services/power_grid_monitor.py",
+            "log_file": "logs/power_grid_monitor.log",
+            "description": "Monitors electricity load, grid stability, and power distribution"
+        }
+    ]
+}

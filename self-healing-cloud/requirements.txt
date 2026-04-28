@@ -1,0 +1,11 @@
+# ──────────────────────────────────────────────────────────────
+# Requirements — AI-Driven Self-Healing Cloud for Smart City
+# ──────────────────────────────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+#
+# All other imports (os, sys, json, time, logging, subprocess,
+# datetime, re, collections) are Python standard-library modules
+# and do NOT need to be installed separately.
+# ──────────────────────────────────────────────────────────────
+
+psutil==6.1.1      # Cross-platform process & system info (CPU, RAM, PID checks)

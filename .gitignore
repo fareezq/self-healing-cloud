@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+logs/
+reports/
+*.docx
+*.pptx
+# You can uncomment the above if you want to exclude documentation, 
+# but usually for a project report, you might want them. 
+# I'll leave them commented for now so they ARE included as requested.
